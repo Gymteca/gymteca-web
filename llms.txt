@@ -18,6 +18,40 @@ Datos clave:
 - [Inicio](https://gymteca.com/): qué es Gymteca, por dónde va el desarrollo, capturas de la app y preguntas frecuentes.
 - [Soporte](https://gymteca.com/soporte): ayuda de la app.
 
+## Ejercicios
+
+- [Ejercicios de gimnasio](https://gymteca.com/ejercicios/): índice de las fichas de ejercicios, con músculo principal, material y dificultad.
+- [Ejercicios de piernas](https://gymteca.com/ejercicios/piernas/): fichas de piernas agrupadas por músculo principal.
+- [Ejercicios de pecho](https://gymteca.com/ejercicios/pecho/): fichas de pecho agrupadas por músculo principal.
+- [Sentadilla con barra](https://gymteca.com/ejercicios/sentadilla-con-barra): cómo se hace, músculos (cuádriceps y glúteos), series de referencia y alternativas.
+- [Sentadilla en Smith](https://gymteca.com/ejercicios/sentadilla-en-smith): cómo se hace, músculos (cuádriceps y glúteos), series de referencia y alternativas.
+- [Prensa de piernas](https://gymteca.com/ejercicios/prensa-de-piernas): cómo se hace, músculos (cuádriceps y glúteos), series de referencia y alternativas.
+- [Sentadilla hack](https://gymteca.com/ejercicios/sentadilla-hack): cómo se hace, músculos (cuádriceps), series de referencia y alternativas.
+- [Sentadilla péndulo](https://gymteca.com/ejercicios/sentadilla-pendulo): cómo se hace, músculos (cuádriceps), series de referencia y alternativas.
+- [Sentadilla goblet con mancuerna](https://gymteca.com/ejercicios/sentadilla-goblet-con-mancuerna): cómo se hace, músculos (cuádriceps y glúteos), series de referencia y alternativas.
+- [Sentadilla con mancuernas](https://gymteca.com/ejercicios/sentadilla-con-mancuernas): cómo se hace, músculos (cuádriceps y glúteos), series de referencia y alternativas.
+- [Curl femoral tumbado](https://gymteca.com/ejercicios/curl-femoral-tumbado): cómo se hace, músculos (isquiotibiales), series de referencia y alternativas.
+- [Curl femoral sentado](https://gymteca.com/ejercicios/curl-femoral-sentado): cómo se hace, músculos (isquiotibiales), series de referencia y alternativas.
+- [Curl femoral de pie en máquina](https://gymteca.com/ejercicios/curl-femoral-de-pie-en-maquina): cómo se hace, músculos (isquiotibiales), series de referencia y alternativas.
+- [Curl femoral de pie en cable](https://gymteca.com/ejercicios/curl-femoral-de-pie-en-cable): cómo se hace, músculos (isquiotibiales), series de referencia y alternativas.
+- [Extensión de cuádriceps](https://gymteca.com/ejercicios/extension-de-cuadriceps): cómo se hace, músculos (cuádriceps), series de referencia y alternativas.
+- [Press de banca con barra](https://gymteca.com/ejercicios/press-de-banca-con-barra): cómo se hace, músculos (pectoral), series de referencia y alternativas.
+- [Press plano con mancuernas](https://gymteca.com/ejercicios/press-plano-con-mancuernas): cómo se hace, músculos (pectoral), series de referencia y alternativas.
+- [Press de pecho en máquina](https://gymteca.com/ejercicios/press-de-pecho-en-maquina): cómo se hace, músculos (pectoral), series de referencia y alternativas.
+- [Press de banca en Smith](https://gymteca.com/ejercicios/press-de-banca-en-smith): cómo se hace, músculos (pectoral), series de referencia y alternativas.
+- [Press inclinado con mancuernas](https://gymteca.com/ejercicios/press-inclinado-con-mancuernas): cómo se hace, músculos (pectoral superior), series de referencia y alternativas.
+- [Press inclinado con barra](https://gymteca.com/ejercicios/press-inclinado-con-barra): cómo se hace, músculos (pectoral superior), series de referencia y alternativas.
+- [Press inclinado en Smith](https://gymteca.com/ejercicios/press-inclinado-en-smith): cómo se hace, músculos (pectoral superior), series de referencia y alternativas.
+- [Press inclinado en máquina](https://gymteca.com/ejercicios/press-inclinado-en-maquina): cómo se hace, músculos (pectoral superior), series de referencia y alternativas.
+- [Remo sentado en máquina](https://gymteca.com/ejercicios/remo-sentado-en-maquina): cómo se hace, músculos (romboides y dorsales), series de referencia y alternativas.
+- [Remo en cable sentado](https://gymteca.com/ejercicios/remo-en-cable-sentado): cómo se hace, músculos (romboides y dorsales), series de referencia y alternativas.
+- [Remo con mancuernas apoyado en banco](https://gymteca.com/ejercicios/remo-con-mancuernas-apoyado-en-banco): cómo se hace, músculos (romboides y dorsales), series de referencia y alternativas.
+- [Remo en T en máquina](https://gymteca.com/ejercicios/remo-en-t-en-maquina): cómo se hace, músculos (romboides y dorsales), series de referencia y alternativas.
+- [Press de hombros con mancuernas](https://gymteca.com/ejercicios/press-de-hombros-con-mancuernas): cómo se hace, músculos (deltoides anterior), series de referencia y alternativas.
+- [Press de hombros en máquina](https://gymteca.com/ejercicios/press-de-hombros-en-maquina): cómo se hace, músculos (deltoides anterior), series de referencia y alternativas.
+- [Press militar en Smith](https://gymteca.com/ejercicios/press-militar-en-smith): cómo se hace, músculos (deltoides anterior), series de referencia y alternativas.
+- [Press militar con barra](https://gymteca.com/ejercicios/press-militar-con-barra): cómo se hace, músculos (deltoides anterior), series de referencia y alternativas.
+
 ## Legal
 
 - [Política de privacidad](https://gymteca.com/privacidad)
