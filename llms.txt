@@ -54,6 +54,13 @@ Datos clave:
 - [Press militar en Smith](https://gymteca.com/ejercicios/press-militar-en-smith): cómo se hace, músculos (deltoides anterior), series de referencia y alternativas.
 - [Press militar con barra](https://gymteca.com/ejercicios/press-militar-con-barra): cómo se hace, músculos (deltoides anterior), series de referencia y alternativas.
 
+## Herramientas
+
+- [Herramientas de gimnasio](https://gymteca.com/herramientas/): calculadoras gratuitas que funcionan en el navegador, sin registro.
+- [Calculadora de 1RM](https://gymteca.com/herramientas/calculadora-1rm): 1RM estimado con la fórmula de Epley, la misma de la app, y tabla de porcentajes del 50 al 95 %.
+- [Calculadora de discos de barra](https://gymteca.com/herramientas/calculadora-discos-barra): qué discos poner a cada lado según el peso total, la barra y los discos disponibles, en kg o libras.
+- [Series semanales por músculo](https://gymteca.com/herramientas/series-semanales-por-musculo): cuántas series a la semana pide cada grupo muscular según nivel y objetivo, con los valores que usa Gymteca.
+
 ## Legal
 
 - [Política de privacidad](https://gymteca.com/privacidad)
