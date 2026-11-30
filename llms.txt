@@ -61,6 +61,16 @@ Datos clave:
 - [Calculadora de discos de barra](https://gymteca.com/herramientas/calculadora-discos-barra): qué discos poner a cada lado según el peso total, la barra y los discos disponibles, en kg o libras.
 - [Series semanales por músculo](https://gymteca.com/herramientas/series-semanales-por-musculo): cuántas series a la semana pide cada grupo muscular según nivel y objetivo, con los valores que usa Gymteca.
 
+## Rutinas
+
+- [Rutina full body de 3 días](https://gymteca.com/rutinas/full-body-3-dias): rutina de cuerpo completo para el gimnasio generada con el algoritmo de la app (ganar músculo, 3 días no seguidos, unos 60 minutos), con ejercicios, series, repeticiones y descansos de cada día, versiones para principiante, intermedio y avanzado, duración de la sesión, cómo progresar y versión imprimible.
+
+## Guías
+
+- [Guías de entrenamiento](https://gymteca.com/guias/): índice de las guías de Gymteca.
+- [Cómo apuntar tus entrenamientos en el gimnasio](https://gymteca.com/guias/como-apuntar-tu-entrenamiento): qué anotar en cada serie (ejercicio, peso, repeticiones), cuándo hacerlo, libreta, hoja de cálculo o app, un ejemplo de cuatro semanas y errores frecuentes.
+- [Progresión de cargas: cuándo subir el peso](https://gymteca.com/guias/progresion-de-cargas): la doble progresión del Coach de Gymteca con ejemplos en kg y lb, saltos de peso por tipo de equipo, tope del 10 % por subida, qué hacer si te quedas corto y cuándo propone una semana de descarga.
+
 ## Legal
 
 - [Política de privacidad](https://gymteca.com/privacidad)
