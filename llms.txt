@@ -63,7 +63,19 @@ Datos clave:
 
 ## Rutinas
 
-- [Rutina full body de 3 días](https://gymteca.com/rutinas/full-body-3-dias): rutina de cuerpo completo para el gimnasio generada con el algoritmo de la app (ganar músculo, 3 días no seguidos, unos 60 minutos), con ejercicios, series, repeticiones y descansos de cada día, versiones para principiante, intermedio y avanzado, duración de la sesión, cómo progresar y versión imprimible.
+Generadas con el algoritmo de la app para perfiles de ejemplo (ganar músculo, sesión completa, persona adulta), con ejercicios, series, repeticiones y descansos de cada día, versiones por nivel, duración de la sesión, cómo progresar y versión imprimible.
+
+- [Rutinas de gimnasio](https://gymteca.com/rutinas/): índice de todas las rutinas, por días y por sitio.
+- [Rutinas de 3 días](https://gymteca.com/rutinas/3-dias/), [de 4 días](https://gymteca.com/rutinas/4-dias/), [de 5 días](https://gymteca.com/rutinas/5-dias/) y [de 6 días](https://gymteca.com/rutinas/6-dias/): comparan los repartos que ofrece la app para esos días (cómo es la semana, días de pierna, duración y series por músculo) y dicen cuál recomienda el generador.
+- [Rutina full body de 2 días](https://gymteca.com/rutinas/full-body-2-dias): dos entrenos de cuerpo completo, A y B, en el gimnasio.
+- [Rutina full body de 3 días](https://gymteca.com/rutinas/full-body-3-dias): tres entrenos de cuerpo completo en días no seguidos, la recomendada para 3 días.
+- [Rutina push pull legs de 3 días](https://gymteca.com/rutinas/push-pull-legs-3-dias): empuje, tirón y pierna, un tipo de movimiento por sesión.
+- [Rutina torso-pierna de 4 días](https://gymteca.com/rutinas/torso-pierna-4-dias): dos días de tren superior y dos de tren inferior (upper lower), la recomendada para 4 días.
+- [Rutina weider de 5 días](https://gymteca.com/rutinas/weider-5-dias): un grupo muscular por día (pecho, espalda, pierna, hombros y brazos).
+- [Rutina push pull legs de 6 días](https://gymteca.com/rutinas/push-pull-legs-6-dias): empuje, tirón y pierna dos veces por semana, la recomendada para 6 días.
+- [Rutina de gimnasio para principiantes](https://gymteca.com/rutinas/principiantes): para empezar de cero, con sesiones de unos 25 minutos casi todo en máquina y versiones de 2, 3 y 4 días.
+- [Rutina en casa con mancuernas](https://gymteca.com/rutinas/en-casa-con-mancuernas): cuerpo completo 3 días con mancuernas de hasta 20 kg y un banco.
+- [Rutina en casa sin material](https://gymteca.com/rutinas/en-casa-sin-material): cuerpo completo 3 días con el propio peso, una mesa y una puerta.
 
 ## Guías
 
