@@ -71,6 +71,7 @@ Generadas con el algoritmo de la app para perfiles de ejemplo (ganar músculo, s
 - [Rutina full body de 3 días](https://gymteca.com/rutinas/full-body-3-dias): tres entrenos de cuerpo completo en días no seguidos, la recomendada para 3 días.
 - [Rutina push pull legs de 3 días](https://gymteca.com/rutinas/push-pull-legs-3-dias): empuje, tirón y pierna, un tipo de movimiento por sesión.
 - [Rutina torso-pierna de 4 días](https://gymteca.com/rutinas/torso-pierna-4-dias): dos días de tren superior y dos de tren inferior (upper lower), la recomendada para 4 días.
+- [Rutina de 5 días: torso, pierna, empuje, tirón y pierna](https://gymteca.com/rutinas/torso-pierna-push-pull-legs-5-dias): cada músculo dos veces por semana y dos días de pierna, la recomendada para 5 días.
 - [Rutina weider de 5 días](https://gymteca.com/rutinas/weider-5-dias): un grupo muscular por día (pecho, espalda, pierna, hombros y brazos).
 - [Rutina push pull legs de 6 días](https://gymteca.com/rutinas/push-pull-legs-6-dias): empuje, tirón y pierna dos veces por semana, la recomendada para 6 días.
 - [Rutina de gimnasio para principiantes](https://gymteca.com/rutinas/principiantes): para empezar de cero, con sesiones de unos 25 minutos casi todo en máquina y versiones de 2, 3 y 4 días.
