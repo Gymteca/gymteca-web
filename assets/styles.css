@@ -192,4 +192,54 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24p
 .contact-cards span{color:var(--green);font-family:var(--mono);font-size:15px}
 @media (max-width:600px){.contact-cards{grid-template-columns:1fr}}
 
+/* FICHAS:INICIO (lo escribe el generador de fichas; no editar a mano) */
+/* Fichas e índices de ejercicios (plantilla B, «respuesta primero») */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.ficha,.indice{padding-top:28px}
+.migas ol{list-style:none;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;color:var(--text3)}
+.migas li{display:flex;gap:8px;align-items:center}
+.migas li+li::before{content:"/";opacity:.6}
+.doc .migas a{color:var(--text2);text-decoration:none}
+.doc .migas a:hover{color:var(--text)}
+.ficha .kicker{margin-bottom:10px}
+.ficha h1,.indice h1{font-size:clamp(28px,4.4vw,42px);text-wrap:balance}
+.doc .def{color:var(--text);font-size:clamp(17px,2vw,19px);line-height:1.55;margin:16px 0 10px}
+.doc .updated{margin-bottom:26px}
+.facts{font-size:15.5px}
+.doc .facts th{width:40%;color:var(--text3);font-weight:500}
+.doc .facts td{color:var(--text)}
+.doc .facts.alts th{color:var(--text);font-weight:600}
+.doc .facts.alts td{color:var(--text2)}
+.doc .facts a,.doc .ej-list a,.doc .links a,.doc .resumen a{color:var(--text);text-decoration:underline;text-decoration-color:var(--green-b);text-underline-offset:3px}
+.doc .facts a:hover,.doc .ej-list a:hover,.doc .links a:hover,.doc .resumen a:hover{text-decoration-color:var(--green)}
+.anim{margin:18px 0 8px}
+.anim img{width:100%;height:auto;aspect-ratio:2/1;border-radius:var(--r);border:1px solid var(--border);background:var(--bg2)}
+.anim figcaption{font-size:14px;color:var(--text3);margin-top:8px}
+.doc ol.tl{list-style:none;margin:18px 0 0 6px;gap:0;border-left:2px solid var(--green-b)}
+.tl li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:10px 0 10px 18px;position:relative}
+.tl li::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.tl .tm{font:500 13px/1.9 var(--mono);color:var(--green)}
+.doc .tl h3{font-size:17px;margin:0 0 2px}
+.tl p{font-size:16px}
+.tip{margin:24px 0 0;padding:18px 20px;border-radius:var(--rsm);border:1px solid var(--green-b);background:var(--green-bg)}
+.tip .kicker{margin-bottom:8px}
+.doc .tip p:last-child{color:var(--text);margin-top:0}
+.doc ul.links,.doc ul.ej-list{list-style:none;margin:12px 0 0;gap:0}
+.links li{padding:10px 0;border-bottom:1px solid var(--border)}
+.links li span{color:var(--text3);margin-right:6px}
+.ej-list li{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid var(--border)}
+.ej-list a{font-weight:600}
+.ej-list span{font-size:15px;color:var(--text3)}
+.doc .indice h2 a,.indice h2 a{color:inherit;text-decoration:none}
+.tw{overflow-x:auto;margin-top:6px}
+.doc .resumen{min-width:540px;font-size:15px}
+.doc .resumen th{color:var(--text3);font:500 12px/1.2 var(--mono);letter-spacing:.8px;text-transform:uppercase}
+.app-cta{margin-top:44px;padding:22px;border-radius:var(--r);background:var(--bg3);border:1px solid var(--border);display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between}
+.doc .app-cta p{color:var(--text);flex:1 1 280px}
+.soon-badge{font:500 13px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:10px 14px;border:1px solid var(--green-b);background:var(--green-bg);color:var(--green);white-space:nowrap}
+.doc .more{margin-top:28px;font-size:15.5px}
+footer .aviso{border-top:0;padding-top:0;margin-top:0}
+@media (max-width:600px){.doc .facts th{width:44%}.tl li{grid-template-columns:52px minmax(0,1fr);gap:8px;padding-left:14px}.app-cta{padding:18px}}
+/* FICHAS:FIN */
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
