@@ -236,6 +236,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24p
 .doc .resumen th{color:var(--text3);font:500 12px/1.2 var(--mono);letter-spacing:.8px;text-transform:uppercase}
 .app-cta{margin-top:44px;padding:22px;border-radius:var(--r);background:var(--bg3);border:1px solid var(--border);display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between}
 .doc .app-cta p{color:var(--text);flex:1 1 280px}
+.doc .app-cta a{color:var(--green);text-underline-offset:3px}
 .soon-badge{font:500 13px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:10px 14px;border:1px solid var(--green-b);background:var(--green-bg);color:var(--green);white-space:nowrap}
 .doc .more{margin-top:28px;font-size:15.5px}
 footer .aviso{border-top:0;padding-top:0;margin-top:0}
