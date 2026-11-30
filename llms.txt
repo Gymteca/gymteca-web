@@ -1,0 +1,31 @@
+# Gymteca
+
+> Gymteca es una app de gimnasio para iPhone, en español, para apuntar tus entrenamientos y seguir tu progreso. Te prepara una rutina a partir de unas preguntas sobre tus días, tu material y tu nivel, te deja registrar cada serie con un toque y lleva el descanso con un temporizador. Su Coach te propone cuándo subir el peso y te explica por qué. Está en desarrollo y llegará pronto al App Store. Solo iPhone.
+
+Datos clave:
+
+- Qué es: app para apuntar entrenamientos de gimnasio y seguir tu progreso.
+- Biblioteca de 420 ejercicios, para el gimnasio y para casa.
+- Funciona sin conexión: los entrenos se guardan en el iPhone, con copias de seguridad.
+- No pide cuenta ni correo y no lleva anuncios.
+- Disponibilidad: en desarrollo. Pronto en el App Store. De momento, solo iPhone.
+- Quién la hace: una sola persona, de principio a fin.
+- No sustituye a un médico ni a un entrenador titulado.
+- Contacto: hola@gymteca.com
+
+## Páginas
+
+- [Inicio](https://gymteca.com/): qué es Gymteca, por dónde va el desarrollo, capturas de la app y preguntas frecuentes.
+- [Soporte](https://gymteca.com/soporte): ayuda de la app.
+
+## Legal
+
+- [Política de privacidad](https://gymteca.com/privacidad)
+- [Términos de uso](https://gymteca.com/terminos)
+- [Aviso legal](https://gymteca.com/aviso-legal)
+
+## Redes
+
+- [Instagram](https://www.instagram.com/gymteca_app/)
+- [TikTok](https://www.tiktok.com/@gymteca)
+- [Facebook](https://www.facebook.com/gymteca)
