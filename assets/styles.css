@@ -298,3 +298,56 @@ footer .aviso{border-top:0;padding-top:0;margin-top:0}
 .herr-lista span{color:var(--text2);font-size:15.5px}
 @media (max-width:600px){.calc{padding:18px}}
 /* HERRAMIENTAS:FIN */
+
+/* RUTINAS-GUIAS:INICIO (rutina full body 3 días, guías y su índice; bloque propio) */
+.rutina,.guia{padding-top:28px}
+.rutina h1,.guia h1{font-size:clamp(28px,4.4vw,42px);text-wrap:balance}
+.doc.rutina .migas a,.doc.guia .migas a{color:var(--text2);text-decoration:none}
+.spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 18px}
+.spec div{padding:14px 16px;border-radius:var(--rsm);background:var(--bg3);border:1px solid var(--border)}
+.spec dt{font:500 12px/1.2 var(--mono);letter-spacing:.8px;text-transform:uppercase;color:var(--text3)}
+.spec dd{margin-top:6px;font-weight:600;color:var(--text);line-height:1.3}
+.doc .origen{font-size:15.5px}
+.imprimir-p{margin-top:16px}
+.imprimir{font:600 15px/1 var(--sans);color:var(--green);background:var(--green-bg);border:1px solid var(--green-b);border-radius:999px;padding:12px 18px;cursor:pointer}
+.imprimir:hover{border-color:var(--green)}
+.quien{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.quien>div{padding:18px 20px;border-radius:var(--rsm);background:var(--bg2);border:1px solid var(--border)}
+.doc .quien h3{margin:0 0 4px;font-size:17px}
+.doc .quien ul{margin-left:18px}
+.doc section.dia{padding:0}
+.doc .dia h3,.doc .dia h4{font-size:19px;margin:30px 0 8px}
+.doc table.rt{table-layout:fixed;width:100%}.doc .rt th:first-child{width:58%}
+.doc .dia h4{font-size:17px}
+.doc .nivel-t{font-size:21px;margin-top:40px}
+.doc table.rt,.doc table.niv{min-width:0;margin-top:6px}
+.doc .rt td:first-child{color:var(--text)}
+.doc .rt td:nth-child(n+2),.doc .rt th:nth-child(n+2){white-space:nowrap;font-family:var(--mono);font-size:14.5px}
+.doc .rt a,.doc.guia td a,.doc .pasos a,.doc.rutina p a,.doc.guia p a,.doc.guia li a,.doc.indice-guias .links a{color:var(--text);text-decoration:underline;text-decoration-color:var(--green-b);text-underline-offset:3px}
+.doc .rt a:hover,.doc.rutina p a:hover,.doc.guia p a:hover,.doc.guia li a:hover{text-decoration-color:var(--green)}
+.rt .nota{display:block;font-size:14px;color:var(--text3);margin-top:2px}
+.doc .dia-pie{font-size:14.5px;color:var(--text3);margin-top:8px}
+.doc .niv th[scope=row]{color:var(--text2);font-weight:500}
+.doc .niv td{color:var(--text)}
+.doc ol.pasos{margin-left:22px;gap:10px}
+.doc .pasos strong{color:var(--text)}
+@media (max-width:700px){.doc.guia th,.doc.guia td{padding:10px 6px;font-size:14px;hyphens:auto}.doc.guia thead th{hyphens:manual}.spec{grid-template-columns:1fr 1fr}.doc .rt th:first-child{width:46%}.doc table.niv{font-size:13.5px;table-layout:fixed}.doc table.niv th:first-child{width:30%}.doc table.niv th,.doc table.niv td{overflow-wrap:break-word;hyphens:auto}.doc table.niv thead th{font-size:12.5px}.quien{grid-template-columns:1fr}.doc .rt td:nth-child(n+2),.doc .rt th:nth-child(n+2){font-size:13.5px}.doc table.rt th,.doc table.rt td,.doc table.niv th,.doc table.niv td{padding:10px 6px}}
+@media print{
+  :root{--bg:#fff;--bg2:#fff;--bg3:#fff;--text:#000;--text2:#222;--text3:#444;--border:#bbb;--border2:#999;--green:#000;--green-b:#999;--green-bg:#fff}
+  html,body{background:#fff;color:#000;font-size:12pt}
+  .nav,.skip,footer,.migas,.imprimir-p,.app-cta,.more,.faq,#preguntas,.doc .updated{display:none!important}
+  .doc{padding:0}
+  .doc .wrap{max-width:none;padding:0}
+  .rutina h1{font-size:22pt;margin-bottom:4pt}
+  .doc .def{font-size:11pt;margin:6pt 0}
+  .doc h2{font-size:15pt;margin:14pt 0 6pt;break-after:avoid}
+  .doc .dia h3,.doc .dia h4,.doc .nivel-t{font-size:13pt;margin:10pt 0 4pt;break-after:avoid}
+  .dia,.quien>div,.niv,.spec{break-inside:avoid}
+  .tw{overflow:visible}
+  .doc table{font-size:10.5pt}
+  .doc th,.doc td{padding:4pt 6pt;border-bottom:1px solid #999}
+  .doc a,.doc .rt a,.doc.rutina p a,.doc .pasos a{color:#000;text-decoration:none}
+  .spec div{border:1px solid #999;padding:6pt 8pt}
+  .quien>div{border:1px solid #999;padding:8pt}
+}
+/* RUTINAS-GUIAS:FIN */
