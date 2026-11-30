@@ -205,7 +205,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24p
 .ficha h1,.indice h1{font-size:clamp(28px,4.4vw,42px);text-wrap:balance}
 .doc .def{color:var(--text);font-size:clamp(17px,2vw,19px);line-height:1.55;margin:16px 0 10px}
 .doc .updated{margin-bottom:26px}
-.facts{font-size:15.5px}
+.facts{font-size:15.5px;table-layout:fixed}
 .doc .facts th{width:40%;color:var(--text3);font-weight:500}
 .doc .facts td{color:var(--text)}
 .doc .facts.alts th{color:var(--text);font-weight:600}
@@ -240,6 +240,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24p
 .soon-badge{font:500 13px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:10px 14px;border:1px solid var(--green-b);background:var(--green-bg);color:var(--green);white-space:nowrap}
 .doc .more{margin-top:28px;font-size:15.5px}
 footer .aviso{border-top:0;padding-top:0;margin-top:0}
+/* Títulos del pie como h3 (orden de encabezados): mismo aspecto que footer h4 de la web */
+footer h3{font-size:13px;font-family:var(--mono);font-weight:500;letter-spacing:1px;text-transform:uppercase;color:var(--text3);margin-bottom:14px}
 @media (max-width:600px){.doc .facts th{width:44%}.tl li{grid-template-columns:52px minmax(0,1fr);gap:8px;padding-left:14px}.app-cta{padding:18px}}
 /* FICHAS:FIN */
 
