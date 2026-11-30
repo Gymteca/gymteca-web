@@ -16,6 +16,8 @@ Datos clave:
 ## Páginas
 
 - [Inicio](https://gymteca.com/): qué es Gymteca, por dónde va el desarrollo, capturas de la app y preguntas frecuentes.
+- [App para apuntar entrenamientos](https://gymteca.com/app-para-apuntar-entrenamientos): cómo se registran en Gymteca las series, los pesos y las repeticiones, qué guarda el historial (récords, 1RM estimado, exportación en CSV), qué mirar al elegir una app de registro y preguntas frecuentes.
+- [App de rutinas de gimnasio](https://gymteca.com/app-rutinas-gimnasio): cómo prepara Gymteca la rutina según tus días (de 2 a 6 a la semana), tu tiempo, tu material y tu nivel, qué hace el Coach, qué mirar al elegir una app que te haga la rutina y preguntas frecuentes.
 - [Soporte](https://gymteca.com/soporte): ayuda de la app.
 
 ## Ejercicios
