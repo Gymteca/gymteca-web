@@ -241,6 +241,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24p
 .doc .more{margin-top:28px;font-size:15.5px}
 footer .aviso{border-top:0;padding-top:0;margin-top:0}
 @media (max-width:600px){.doc .facts th{width:44%}.tl li{grid-template-columns:52px minmax(0,1fr);gap:8px;padding-left:14px}.app-cta{padding:18px}}
+/* Bloque redactado tras el consejo técnico: sin el relleno de las secciones de la portada */
+.doc .bloque{padding:0}
 /* FICHAS:FIN */
 
 /* Páginas de producto (app para apuntar entrenamientos, app de rutinas) */
