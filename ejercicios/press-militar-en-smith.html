@@ -10,6 +10,7 @@
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_ES">
@@ -78,8 +79,15 @@
       "height": 640,
       "caption": "Press militar en Smith en la animación 3D de Gymteca: a la izquierda, sentado bajo la barra de la Smith con la barra a la altura del mentón; a la derecha, con la barra guiada empujada encima de la cabeza.",
       "creator": {
-        "@id": "https://gymteca.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://gymteca.com/#org",
+        "name": "Gymteca",
+        "url": "https://gymteca.com/"
+      },
+      "creditText": "Gymteca",
+      "copyrightNotice": "© 2026 Gymteca",
+      "license": "https://gymteca.com/aviso-legal",
+      "acquireLicensePage": "https://gymteca.com/soporte"
     },
     {
       "@id": "https://gymteca.com/ejercicios/press-militar-en-smith#migas",
@@ -100,6 +108,12 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Hombros",
+          "item": "https://gymteca.com/ejercicios/hombros/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Press militar en Smith"
         }
       ]
@@ -144,6 +158,12 @@
           "text": "Antebrazos verticales antes de volver a empujar."
         }
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gymteca.com/#web",
+      "name": "Gymteca",
+      "url": "https://gymteca.com/"
     }
   ]
 }
@@ -167,7 +187,7 @@
 
 <main id="main" class="doc ficha">
   <article class="wrap">
-    <nav class="migas" aria-label="Migas de pan"><ol><li><a href="/">Inicio</a></li><li><a href="/ejercicios/">Ejercicios</a></li><li aria-current="page">Press militar en Smith</li></ol></nav>
+    <nav class="migas" aria-label="Migas de pan"><ol><li><a href="/">Inicio</a></li><li><a href="/ejercicios/">Ejercicios</a></li><li><a href="/ejercicios/hombros/">Hombros</a></li><li aria-current="page">Press militar en Smith</li></ol></nav>
     <p class="kicker">Hombros · Empuje vertical</p>
     <h1>Press militar en Smith: cómo se hace y qué músculos trabaja</h1>
     <p class="def">El press militar en Smith se hace sentado en un banco dentro de la multipower, empujando la barra desde la altura del mentón hasta encima de la cabeza. El press militar en Smith trabaja sobre todo deltoides anterior, y en menor medida deltoides lateral y tríceps; Gymteca lo programa de entrada en 3 series de 10 repeticiones. También se conoce como «press de hombros en smith» o «smith shoulder press».</p>
@@ -188,7 +208,7 @@
 
     <h2>¿Cómo se hace el press militar en Smith?</h2>
     <figure class="anim">
-      <img src="/assets/img/ejercicios/press-militar-en-smith.webp" width="1280" height="640" alt="Press militar en Smith en la animación 3D de Gymteca: a la izquierda, sentado bajo la barra de la Smith con la barra a la altura del mentón; a la derecha, con la barra guiada empujada encima de la cabeza." loading="lazy" decoding="async">
+      <img src="/assets/img/ejercicios/press-militar-en-smith.webp" srcset="/assets/img/ejercicios/press-militar-en-smith-640.webp 640w, /assets/img/ejercicios/press-militar-en-smith-960.webp 960w, /assets/img/ejercicios/press-militar-en-smith.webp 1280w" sizes="(max-width: 780px) calc(100vw - 40px), 740px" width="1280" height="640" alt="Press militar en Smith en la animación 3D de Gymteca: a la izquierda, sentado bajo la barra de la Smith con la barra a la altura del mentón; a la derecha, con la barra guiada empujada encima de la cabeza." loading="lazy" decoding="async">
       <figcaption>Posición inicial y final del recorrido, de la animación 3D de la app.</figcaption>
     </figure>
     <ol class="tl">
@@ -218,15 +238,15 @@
 
     <aside class="app-cta" aria-label="La app Gymteca"><p>Apunta en Gymteca tus series del press militar en Smith y deja que el Coach te diga cuándo subir el peso. Más sobre la <a href="/app-para-apuntar-entrenamientos">app para apuntar entrenamientos</a>.</p><span class="soon-badge">Pronto en el App Store</span></aside>
 
-    <p class="more">Más ejercicios: <a href="/ejercicios/">todos los ejercicios</a></p>
+    <p class="more">Más ejercicios: <a href="/ejercicios/hombros/">ejercicios de hombros</a> · <a href="/ejercicios/">todos los ejercicios</a></p>
   </article>
 </main>
 
 <footer>
   <div class="wrap">
     <div><a class="logo" href="/"><img src="/assets/img/teca.svg" alt="" width="32" height="32">Gymteca</a></div>
-    <div><h4>Gymteca</h4><ul><li><a href="/app-para-apuntar-entrenamientos">App para apuntar entrenamientos</a></li><li><a href="/app-rutinas-gimnasio">App de rutinas de gimnasio</a></li><li><a href="/ejercicios/">Ejercicios</a></li><li><a href="/#estado">Por dónde va</a></li><li><a href="/soporte">Soporte</a></li></ul></div>
-    <div><h4>Legal</h4><ul><li><a href="/privacidad">Política de privacidad</a></li><li><a href="/terminos">Términos de uso</a></li><li><a href="/aviso-legal">Aviso legal</a></li></ul></div>
+    <div><h3>Gymteca</h3><ul><li><a href="/app-para-apuntar-entrenamientos">App para apuntar entrenamientos</a></li><li><a href="/app-rutinas-gimnasio">App de rutinas de gimnasio</a></li><li><a href="/ejercicios/">Ejercicios</a></li><li><a href="/herramientas/">Herramientas</a></li><li><a href="/rutinas/full-body-3-dias">Rutina full body 3 días</a></li><li><a href="/guias/">Guías</a></li><li><a href="/#estado">Por dónde va</a></li><li><a href="/soporte">Soporte</a></li></ul></div>
+    <div><h3>Legal</h3><ul><li><a href="/privacidad">Política de privacidad</a></li><li><a href="/terminos">Términos de uso</a></li><li><a href="/aviso-legal">Aviso legal</a></li></ul></div>
     <p class="copy aviso">Información general de entrenamiento. No sustituye el consejo de un profesional sanitario. <a href="/terminos">Términos de uso</a></p>
     <p class="copy">© 2026 Gymteca</p>
   </div>
