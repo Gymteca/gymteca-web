@@ -146,3 +146,4 @@ Generadas con el algoritmo de la app para perfiles de ejemplo (ganar músculo, s
 - [Instagram](https://www.instagram.com/gymteca_app/)
 - [TikTok](https://www.tiktok.com/@gymteca)
 - [Facebook](https://www.facebook.com/gymteca)
+- [YouTube](https://www.youtube.com/@Gymteca)
