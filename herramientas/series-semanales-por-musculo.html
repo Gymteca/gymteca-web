@@ -58,9 +58,9 @@
         "@id": "https://gymteca.com/herramientas/series-semanales-por-musculo#migas"
       },
       "datePublished": "2026-11-30",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-05",
       "author": {
-        "@id": "https://gymteca.com/#org"
+        "@id": "https://gymteca.com/#autor"
       },
       "publisher": {
         "@id": "https://gymteca.com/#org"
@@ -155,6 +155,38 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://gymteca.com/#org",
+      "name": "Gymteca",
+      "url": "https://gymteca.com/",
+      "logo": "https://gymteca.com/assets/img/icon-512.png",
+      "email": "hola@gymteca.com",
+      "sameAs": [
+        "https://www.instagram.com/gymteca_app/",
+        "https://www.tiktok.com/@gymteca",
+        "https://www.facebook.com/gymteca",
+        "https://www.youtube.com/@Gymteca"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gymteca.com/#web",
+      "url": "https://gymteca.com/",
+      "name": "Gymteca",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://gymteca.com/#org"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gymteca.com/#autor",
+      "name": "Christian Romero Mascaraque",
+      "worksFor": {
+        "@id": "https://gymteca.com/#org"
+      }
     }
   ]
 }
@@ -173,7 +205,7 @@
       <li><a href="/guias/">Guías</a></li>
       <li><a href="/app-para-apuntar-entrenamientos">La app</a></li>
     </ul>
-    <a class="btn btn-primary btn-sm" href="https://www.instagram.com/gymteca_app/" rel="noopener">Seguir en Instagram</a>
+    <a class="btn btn-primary btn-sm" href="/#avisame">Avísame</a>
   </div>
 </header>
 
@@ -183,7 +215,7 @@
     <p class="kicker">Herramienta gratuita · sin registro</p>
     <h1>Calculadora de series semanales por músculo</h1>
     <p class="def">La calculadora de series semanales de Gymteca indica cuántas series por semana pide cada grupo muscular según tu nivel y tu objetivo. Parte de una base por músculo y nivel, por ejemplo 8, 11 y 13 series de pecho para principiante, intermedio y avanzado, y la ajusta según el objetivo. Un intermedio que quiere ganar músculo trabaja el pecho unas 11 series a la semana.</p>
-    <p class="updated">Gymteca · Actualizado el <time datetime="2026-11-30">30 de noviembre de 2026</time></p>
+    <p class="updated">Por Christian Romero Mascaraque · Actualizado el <time datetime="2026-12-05">5 de diciembre de 2026</time></p>
 
     <section class="calc-sec" aria-labelledby="calc-titulo">
       <h2 id="calc-titulo">Calcula tus series semanales</h2>
@@ -239,6 +271,13 @@
       <li>Las cifras se redondean a series enteras. Si el cálculo da 1,3, la calculadora enseña 1.</li>
     </ul>
 
+    <h2 id="fuentes">Fórmula y fuentes</h2>
+    <ul class="links fuentes">
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/27433992/" rel="noopener">Schoenfeld, Ogborn y Krieger (2017). Dose-response relationship between weekly resistance training volume and increases in muscle mass. Journal of Sports Sciences 35(11)</a>: más series semanales por músculo se asociaron a más ganancia de masa muscular, de forma gradual; la comparación por tramos (menos de 5, de 5 a 9 y 10 o más series) fue solo una tendencia.</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/19204579/" rel="noopener">American College of Sports Medicine (2009). Progression models in resistance training for healthy adults. Medicine &amp; Science in Sports &amp; Exercise 41(3)</a>: distingue principiantes, intermedios (unos 6 meses de entrenamiento constante) y avanzados (años de experiencia), y recomienda programas de más volumen, con varias series, para maximizar la hipertrofia.</li>
+    </ul>
+    <p>Ninguna de las dos referencias da las cifras de las tablas: sirven de contexto. La base por grupo y nivel, los factores de objetivo, el suelo de 4 series y el tope de 10 por sesión son la regla que usa Gymteca; no es una norma universal.</p>
+
     <h2>Más herramientas y ejercicios</h2>
     <ul class="links">
       <li>Pecho: <a href="/ejercicios/pecho/">ejercicios de pecho</a>, como el <a href="/ejercicios/press-plano-con-mancuernas">press plano con mancuernas</a>.</li>
@@ -257,7 +296,7 @@
       <details><summary>¿Usa Gymteca estas cifras para mi rutina?</summary><p>Sí. La app parte de estos valores cuando prepara tu rutina y los combina con tus días, tu tiempo y tu material. Esta calculadora enseña la parte más sencilla: el objetivo de series por grupo, nivel y objetivo. Gymteca es una app para iPhone que llegará pronto al App Store.</p></details>
     </div>
 
-    <aside class="app-cta" aria-label="La app Gymteca"><p>Deja que Gymteca reparta estas series en una rutina a tu medida y apunta cada serie para ver cómo avanzas.</p><span class="soon-badge">Pronto en el App Store</span></aside>
+    <aside class="app-cta" aria-label="La app Gymteca"><p>Deja que Gymteca reparta estas series en una rutina a tu medida y apunta cada serie para ver cómo avanzas.</p><span class="soon-badge">Pronto en el App Store</span><a class="btn btn-primary btn-sm" href="/#avisame" style="color:var(--accent-ink);text-decoration:none">Avísame cuando salga</a></aside>
 
     <p class="more">Más: <a href="/herramientas/">todas las herramientas</a> · <a href="/ejercicios/">ejercicios de gimnasio</a> · <a href="/app-para-apuntar-entrenamientos">app para apuntar entrenamientos</a></p>
   </article>

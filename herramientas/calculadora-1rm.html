@@ -58,9 +58,9 @@
         "@id": "https://gymteca.com/herramientas/calculadora-1rm#migas"
       },
       "datePublished": "2026-11-30",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-05",
       "author": {
-        "@id": "https://gymteca.com/#org"
+        "@id": "https://gymteca.com/#autor"
       },
       "publisher": {
         "@id": "https://gymteca.com/#org"
@@ -155,6 +155,38 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://gymteca.com/#org",
+      "name": "Gymteca",
+      "url": "https://gymteca.com/",
+      "logo": "https://gymteca.com/assets/img/icon-512.png",
+      "email": "hola@gymteca.com",
+      "sameAs": [
+        "https://www.instagram.com/gymteca_app/",
+        "https://www.tiktok.com/@gymteca",
+        "https://www.facebook.com/gymteca",
+        "https://www.youtube.com/@Gymteca"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gymteca.com/#web",
+      "url": "https://gymteca.com/",
+      "name": "Gymteca",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://gymteca.com/#org"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gymteca.com/#autor",
+      "name": "Christian Romero Mascaraque",
+      "worksFor": {
+        "@id": "https://gymteca.com/#org"
+      }
     }
   ]
 }
@@ -173,7 +205,7 @@
       <li><a href="/guias/">Guías</a></li>
       <li><a href="/app-para-apuntar-entrenamientos">La app</a></li>
     </ul>
-    <a class="btn btn-primary btn-sm" href="https://www.instagram.com/gymteca_app/" rel="noopener">Seguir en Instagram</a>
+    <a class="btn btn-primary btn-sm" href="/#avisame">Avísame</a>
   </div>
 </header>
 
@@ -183,7 +215,7 @@
     <p class="kicker">Herramienta gratuita · sin registro</p>
     <h1>Calculadora de 1RM: calcula tu repetición máxima estimada</h1>
     <p class="def">La calculadora de 1RM de Gymteca estima el peso máximo que podrías levantar una sola vez a partir de un peso y de las repeticiones que hiciste con él. Usa la fórmula de Epley, 1RM = peso × (1 + repeticiones / 30), con un máximo de 30 repeticiones, y redondea a 0,5 kg. Por ejemplo, 80 kg × 8 repeticiones dan un 1RM estimado de 101,5 kg (224 lb).</p>
-    <p class="updated">Gymteca · Actualizado el <time datetime="2026-11-30">30 de noviembre de 2026</time></p>
+    <p class="updated">Por Christian Romero Mascaraque · Actualizado el <time datetime="2026-12-05">5 de diciembre de 2026</time></p>
 
     <section class="calc-sec" aria-labelledby="calc-titulo">
       <h2 id="calc-titulo">Calcula tu 1RM estimado</h2>
@@ -219,6 +251,9 @@
       <li>Las repeticiones de la tabla son orientativas: dos personas con el mismo 1RM no hacen las mismas repeticiones con el 75 %.</li>
     </ul>
 
+    <h2 id="fuentes">Fórmula y fuentes</h2>
+    <p>La fórmula es la de Epley, tal como se usa habitualmente para estimar el 1RM: peso × (1 + repeticiones / 30). El tope de 30 repeticiones y el redondeo a 0,5 kg son decisiones de Gymteca, las mismas que usa la app.</p>
+
     <h2>Más herramientas y ejercicios</h2>
     <ul class="links">
       <li>Ejercicios con barra para probar la calculadora: <a href="/ejercicios/press-de-banca-con-barra">press de banca con barra</a>, <a href="/ejercicios/sentadilla-con-barra">sentadilla con barra</a> y <a href="/ejercicios/press-militar-con-barra">press militar con barra</a>.</li>
@@ -238,7 +273,7 @@
       <details><summary>¿Calcula Gymteca el 1RM dentro de la app?</summary><p>Sí. La app de Gymteca estima el 1RM de cada ejercicio con peso a partir de las series que apuntas, con esta misma fórmula, y lo enseña en la ficha del ejercicio junto a la gráfica de peso máximo. Gymteca es una app para iPhone que llegará pronto al App Store.</p></details>
     </div>
 
-    <aside class="app-cta" aria-label="La app Gymteca"><p>Apunta tus series en Gymteca y deja que la app calcule por ti el 1RM estimado de cada ejercicio.</p><span class="soon-badge">Pronto en el App Store</span></aside>
+    <aside class="app-cta" aria-label="La app Gymteca"><p>Apunta tus series en Gymteca y deja que la app calcule por ti el 1RM estimado de cada ejercicio.</p><span class="soon-badge">Pronto en el App Store</span><a class="btn btn-primary btn-sm" href="/#avisame" style="color:var(--accent-ink);text-decoration:none">Avísame cuando salga</a></aside>
 
     <p class="more">Más: <a href="/herramientas/">todas las herramientas</a> · <a href="/ejercicios/">ejercicios de gimnasio</a> · <a href="/app-para-apuntar-entrenamientos">app para apuntar entrenamientos</a></p>
   </article>
