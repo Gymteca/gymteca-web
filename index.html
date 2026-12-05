@@ -395,7 +395,7 @@ var e=f.querySelector('.avisame-estado'),b=f.querySelector('button');
 f.addEventListener('submit',function(ev){ev.preventDefault();b.disabled=true;e.hidden=true;
 fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
 if(!d||!d.success)throw 0;f.querySelector('.avisame-row').hidden=true;f.querySelector('label').hidden=true;
-e.textContent='Hecho. Te aviso por correo el día que Gymteca llegue al App Store.';e.className='avisame-estado ok';e.hidden=false;
+e.textContent='Casi está. Te he enviado un correo: pulsa el enlace para confirmar y quedas en la lista.';e.className='avisame-estado ok';e.hidden=false;
 }).catch(function(){b.disabled=false;e.textContent='No se ha podido apuntar tu correo. Prueba otra vez en un momento.';e.className='avisame-estado';e.hidden=false;});});})();
 </script>
 </body>
