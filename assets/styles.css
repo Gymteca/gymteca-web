@@ -328,7 +328,7 @@ footer .aviso{border-top:0;padding-top:0;margin-top:0}
 .doc .nivel-t{font-size:21px;margin-top:40px}
 .doc table.rt,.doc table.niv{min-width:0;margin-top:6px}
 .doc .rt td:first-child{color:var(--text)}
-.doc .rt td:nth-child(n+2),.doc .rt th:nth-child(n+2){white-space:nowrap;font-family:var(--mono);font-size:14.5px}
+.doc .rt td:nth-child(n+2),.doc .rt th:nth-child(n+2){white-space:nowrap;font-family:var(--mono);font-size:14.5px}.doc .rt th:nth-child(n+2){white-space:normal;line-height:1.25;vertical-align:bottom}
 .doc .rt a,.doc.guia td a,.doc .pasos a,.doc.rutina p a,.doc.guia p a,.doc.guia li a,.doc.indice-guias .links a{color:var(--text);text-decoration:underline;text-decoration-color:var(--green-b);text-underline-offset:3px}
 .doc .rt a:hover,.doc.rutina p a:hover,.doc.guia p a:hover,.doc.guia li a:hover{text-decoration-color:var(--green)}
 .rt .nota{display:block;font-size:14px;color:var(--text3);margin-top:2px}
