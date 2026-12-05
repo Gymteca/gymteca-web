@@ -6,6 +6,7 @@ Datos clave:
 
 - Qué es: app para apuntar entrenamientos de gimnasio y seguir tu progreso.
 - Biblioteca de 420 ejercicios, para el gimnasio y para casa, todos con su técnica en animación 3D.
+- Los 420 ejercicios son los de la app. Esta web publica por ahora 76 fichas de ejercicio; el resto se irá añadiendo.
 - Funciona sin conexión: los entrenos se guardan en el iPhone, con copias de seguridad.
 - No pide cuenta ni correo y no lleva anuncios.
 - Precio previsto: de pago, sin plan gratuito. Gymteca Pro costará 4,99 al mes o 49,99 al año (con dos semanas de prueba gratuita para quien no la haya usado antes) o 79,99 en un pago único «de por vida», sin prueba. Son precios de referencia; el definitivo, en tu moneda, será el que muestre el App Store al comprar.
