@@ -187,7 +187,7 @@
       <li><a href="#estado">Por dónde va</a></li>
       <li><a href="#preguntas">Preguntas</a></li>
     </ul>
-    <a class="btn btn-primary btn-sm" href="https://www.instagram.com/gymteca_app/" rel="noopener">Seguir en Instagram</a>
+    <a class="btn btn-primary btn-sm" href="#avisame">Avísame</a>
   </div>
 </header>
 
@@ -199,8 +199,20 @@
       <p class="who">Una app · una persona · a la vista</p>
       <h1>Gymteca, la app para <em>apuntar tus entrenamientos</em> y rutinas de gimnasio.</h1>
       <p class="lead">Gymteca es una app de gimnasio para iPhone, en español, para apuntar tus entrenamientos y seguir tu progreso. Te prepara una rutina a partir de unas preguntas sobre tus días, tu material y tu nivel, te deja registrar cada serie con un toque y lleva el descanso con un temporizador. Su Coach te propone cuándo subir el peso y te explica por qué. Llegará pronto al App Store.</p>
+      <form class="avisame" id="avisame" method="POST" action="https://739e7bc8.sibforms.com/serve/MUIFAL-4iW8cARfggZEbMdIsWjOCA_8_fYGpSW1kVs0KNetvNttR6VUWb3oU_rOhGAiImqX9-zDkvu7pO11jqHQbmyUz9tnz6ITqEujv_qywxNGlYTimP3qsyGxY0SnP9rlXlJlcsjyQcrA17-jMh8oiHOOQ-B3Kjop5fSsdRZZ2d6Pdnibry-q3kmkW5aPX0KVD1MX1AxiA9WjBsA==">
+        <label for="av-email">Avísame cuando salga</label>
+        <div class="avisame-row">
+          <input id="av-email" type="email" name="EMAIL" placeholder="tu@correo.com" autocomplete="email" inputmode="email" required>
+          <button class="btn btn-primary" type="submit">Avísame</button>
+        </div>
+        <input class="avisame-hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="locale" value="es">
+        <input type="hidden" name="html_type" value="simple">
+        <p class="avisame-nota">Solo para avisarte del lanzamiento. Te das de baja cuando quieras. <a href="/privacidad#lista-de-aviso">Privacidad</a></p>
+        <p class="avisame-estado" role="status" aria-live="polite" hidden></p>
+      </form>
       <div class="cta">
-        <a class="btn btn-primary" href="https://www.instagram.com/gymteca_app/" rel="noopener">Seguir en Instagram →</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/gymteca_app/" rel="noopener">Seguir en Instagram →</a>
         <a class="btn btn-ghost" href="#que-hace">Qué hace</a>
       </div>
       <p class="soon"><span class="state">En desarrollo</span> · Próximamente en el App Store · Solo iPhone</p>
@@ -297,8 +309,8 @@
 <section class="final">
   <div class="wrap">
     <h2>Sigue la construcción.</h2>
-    <p>Lo voy contando en Instagram, TikTok, Facebook y YouTube.</p>
-    <div class="cta"><a class="btn btn-primary" href="https://www.instagram.com/gymteca_app/" rel="noopener">Instagram →</a><a class="btn btn-ghost" href="https://www.tiktok.com/@gymteca" rel="noopener">TikTok</a><a class="btn btn-ghost" href="https://www.facebook.com/gymteca" rel="noopener">Facebook</a><a class="btn btn-ghost" href="https://www.youtube.com/@Gymteca" rel="noopener">YouTube</a></div>
+    <p>Deja tu correo y te aviso el día que salga. Mientras, lo voy contando en Instagram, TikTok, Facebook y YouTube.</p>
+    <div class="cta"><a class="btn btn-primary" href="#avisame">Avísame cuando salga</a><a class="btn btn-ghost" href="https://www.instagram.com/gymteca_app/" rel="noopener">Instagram</a><a class="btn btn-ghost" href="https://www.tiktok.com/@gymteca" rel="noopener">TikTok</a><a class="btn btn-ghost" href="https://www.facebook.com/gymteca" rel="noopener">Facebook</a><a class="btn btn-ghost" href="https://www.youtube.com/@Gymteca" rel="noopener">YouTube</a></div>
   </div>
 </section>
 
@@ -376,6 +388,15 @@
   img.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
   img.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50){show(cur+(dx<0?1:-1));}},{passive:true});
 })();
+</script>
+<script>
+(function(){var f=document.getElementById('avisame');if(!f||!window.fetch||!window.FormData)return;
+var e=f.querySelector('.avisame-estado'),b=f.querySelector('button');
+f.addEventListener('submit',function(ev){ev.preventDefault();b.disabled=true;e.hidden=true;
+fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
+if(!d||!d.success)throw 0;f.querySelector('.avisame-row').hidden=true;f.querySelector('label').hidden=true;
+e.textContent='Hecho. Te aviso por correo el día que Gymteca llegue al App Store.';e.className='avisame-estado ok';e.hidden=false;
+}).catch(function(){b.disabled=false;e.textContent='No se ha podido apuntar tu correo. Prueba otra vez en un momento.';e.className='avisame-estado';e.hidden=false;});});})();
 </script>
 </body>
 </html>
