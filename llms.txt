@@ -135,6 +135,8 @@ Generadas con el algoritmo de la app para perfiles de ejemplo (ganar músculo, s
 - [Guías de entrenamiento](https://gymteca.com/guias/): índice de las guías de Gymteca.
 - [Cómo apuntar tus entrenamientos en el gimnasio](https://gymteca.com/guias/como-apuntar-tu-entrenamiento): qué anotar en cada serie (ejercicio, peso, repeticiones), cuándo hacerlo, libreta, hoja de cálculo o app, un ejemplo de cuatro semanas y errores frecuentes.
 - [Progresión de cargas: cuándo subir el peso](https://gymteca.com/guias/progresion-de-cargas): la doble progresión del Coach de Gymteca con ejemplos en kg y lb, saltos de peso por tipo de equipo, tope del 10 % por subida, qué hacer si te quedas corto y cuándo propone una semana de descarga.
+- [Semana de descarga: qué es y cada cuánto hacerla](https://gymteca.com/guias/semana-de-descarga): qué es una semana de descarga, cada cuánto la propone el Coach de Gymteca según la experiencia y el registro, cómo hacerla con menos series o menos peso (ejemplos en kilos) y qué señales del registro la piden, con fuentes.
+- [Plantilla para apuntar tus entrenamientos](https://gymteca.com/guias/plantilla-para-apuntar-entrenamientos): hoja imprimible para apuntar ejercicio, peso en kilos y repeticiones de cada serie, esfuerzo y notas, con un ejemplo relleno y cómo leerla para progresar.
 
 ## Legal
 
