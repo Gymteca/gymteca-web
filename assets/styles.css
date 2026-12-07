@@ -262,6 +262,8 @@ footer .aviso{border-top:0;padding-top:0;margin-top:0}
 .duo p{color:var(--text2);margin-top:14px;max-width:34em}
 .prod .card a,.prod .faq a,.prod .note a,.duo a,.log-foot a{text-decoration-color:var(--green-b);text-underline-offset:3px}
 .prod .note{color:var(--text2);margin-top:28px;max-width:46em}
+.prod table.registro{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.prod .registro th,.prod .registro td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--border);vertical-align:top}.prod .registro thead th{color:var(--text3);font:500 12px/1.2 var(--mono);letter-spacing:.8px;text-transform:uppercase}.prod .registro tbody th{color:var(--text);font-weight:600}.prod .registro tbody th span{display:block;color:var(--text3);font:500 13px/1.4 var(--mono);margin-top:2px}.prod .registro td{color:var(--text2)}.prod .registro a{color:var(--text);text-decoration-color:var(--green-b);text-underline-offset:3px}
+@media (max-width:600px){.prod .registro th,.prod .registro td{padding:9px 6px;font-size:14px}}
 @media (max-width:820px){.duo{grid-template-columns:1fr;gap:28px}.duo .phone,.duo.rev .phone{order:0;margin:0 auto}}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
