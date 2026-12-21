@@ -1,23 +1,23 @@
 # Gymteca
 
-> Gymteca es una app de gimnasio para iPhone, en español, para apuntar tus entrenamientos y seguir tu progreso. Te prepara una rutina a partir de unas preguntas sobre tus días, tu material y tu nivel, te deja registrar cada serie con un toque y lleva el descanso con un temporizador. Su Coach te propone cuándo subir el peso y te explica por qué. Está en desarrollo y llegará pronto al App Store. Solo iPhone.
+> Gymteca es una app de gimnasio para iPhone, en español, para apuntar tus entrenamientos y seguir tu progreso. Te prepara una rutina a partir de unas preguntas sobre tus días, tu material y tu nivel, te deja registrar cada serie con un toque y lleva el descanso con un temporizador. Su Coach te propone cuándo subir el peso y te explica por qué. Disponible en el App Store. Solo iPhone.
 
 Datos clave:
 
 - Qué es: app para apuntar entrenamientos de gimnasio y seguir tu progreso.
 - Biblioteca de 420 ejercicios, para el gimnasio y para casa, todos con su técnica en animación 3D.
-- Los 420 ejercicios son los de la app. Esta web publica por ahora 76 fichas de ejercicio; el resto se irá añadiendo.
+- Los 420 ejercicios son los de la app. Esta web publica por ahora 212 fichas de ejercicio; el resto se irá añadiendo.
 - Funciona sin conexión: los entrenos se guardan en el iPhone, con copias de seguridad.
 - No pide cuenta ni correo y no lleva anuncios.
-- Precio previsto: de pago, sin plan gratuito. Gymteca Pro costará 4,99 al mes o 49,99 al año (con dos semanas de prueba gratuita para quien no la haya usado antes) o 79,99 en un pago único «de por vida», sin prueba. Son precios de referencia; el definitivo, en tu moneda, será el que muestre el App Store al comprar.
-- Disponibilidad: en desarrollo. Pronto en el App Store. De momento, solo iPhone.
+- Precio: descarga gratuita, sin plan gratuito. Para usarla hace falta Gymteca Pro: 4,99 al mes o 49,99 al año (con dos semanas de prueba gratuita para quien no la haya usado antes) o 79,99 en un pago único «de por vida», sin prueba. Son precios de referencia; el definitivo, en tu moneda, es el que muestra el App Store al comprar.
+- Disponibilidad: en el App Store, como «Gymteca para iPhone»: https://apps.apple.com/app/idAPP_STORE_ID_PENDIENTE. De momento, solo iPhone.
 - Quién la hace: una sola persona, de principio a fin.
 - No sustituye a un médico ni a un entrenador titulado.
 - Contacto: hola@gymteca.com
 
 ## Páginas
 
-- [Inicio](https://gymteca.com/): qué es Gymteca, por dónde va el desarrollo, capturas de la app y preguntas frecuentes.
+- [Inicio](https://gymteca.com/): qué es Gymteca, enlace de descarga en el App Store, capturas de la app y preguntas frecuentes.
 - [App para apuntar entrenamientos](https://gymteca.com/app-para-apuntar-entrenamientos): qué se guarda de cada serie según el tipo de ejercicio, cuánto se tarda en apuntarla, cómo se ve una sesión, una semana y un mes de registro en kilos, qué hace la app con los datos (récords, objetivo de la próxima vez, medidor de fatiga, CSV) y cómo apunta sin cobertura.
 - [App de rutinas de gimnasio](https://gymteca.com/app-rutinas-gimnasio): cómo prepara Gymteca la rutina según tus días (de 2 a 6 a la semana), tu tiempo, tu material y tu nivel, qué hace el Coach, qué mirar al elegir una app que te haga la rutina y preguntas frecuentes.
 - [Soporte](https://gymteca.com/soporte): ayuda de la app.
