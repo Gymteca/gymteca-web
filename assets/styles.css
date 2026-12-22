@@ -247,6 +247,8 @@ footer .aviso{border-top:0;padding-top:0;margin-top:0}
 .doc .ampliado,.doc .faq-ficha{padding:0}
 .doc .faq-ficha h3{margin-top:22px}
 /* FICHAS:FIN */
+/* Insignia oficial de Apple («Consíguelo en el App Store»): arte sin modificar, alto mínimo 40 px y margen libre de un cuarto de su altura */
+.store-badge{display:inline-block;line-height:0;padding:10px;margin:-10px;flex:none}.store-badge img{display:block;height:40px;width:auto}.store-badge.lg img{height:48px}.store-hero{margin:30px 0 6px}.store-badge:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:10px}
 
 /* Páginas de producto (app para apuntar entrenamientos, app de rutinas) */
 .prod .migas a{color:var(--text2);text-decoration:none}
