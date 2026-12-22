@@ -89,7 +89,7 @@ body:has(>main>.portada) .nav,body:has(>.prod) .nav,body:has(>.ficha) .nav,body:
 .log-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 0 18px}
 .log-h h2{font-size:26px;letter-spacing:-.03em;line-height:1.1}
 .log-h span{font-weight:600;font-size:16px;color:var(--green);white-space:nowrap}
-.meter{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;padding:0 0 14px}
+.meter{display:grid;gap:5px;padding:0 0 14px}
 .meter i{height:10px;border-radius:3px;background:var(--bg4)}
 .meter .d{background:var(--menta)}
 .meter .n{background:var(--coral)}
@@ -105,12 +105,13 @@ body:has(>main>.portada) .nav,body:has(>.prod) .nav,body:has(>.ficha) .nav,body:
 .marcha .log{padding:0;border-radius:0}
 .marcha .log-h h2{font-size:clamp(34px,5vw,64px);letter-spacing:-.045em}
 .marcha .log-h span{font-size:20px}
+.marcha .log-h{flex-wrap:wrap}
 @media (min-width:1000px){
   .marcha .log-h{padding-bottom:30px}
-  .marcha .meter{display:none}
   .marcha ol{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
   .marcha .log li{display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:0;padding:0;font-size:16px;line-height:1.28;text-wrap:balance}
   .marcha .log li::before{content:"";width:100%;height:14px;border-radius:4px;background:var(--bg4);margin-bottom:12px}
+  .marcha .log li:not(.d)::before{background:none;box-shadow:inset 0 2px var(--bg4);border-radius:0}
   .marcha .log li.d::before{background:var(--menta)}.marcha .log li.n::before{background:var(--coral)}
   .marcha .log li .i{font-size:30px;line-height:1;letter-spacing:-.03em;color:var(--text)}
   .marcha .log li.t .i{color:var(--text3)}
