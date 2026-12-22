@@ -8,9 +8,10 @@ Datos clave:
 - Biblioteca de 420 ejercicios, para el gimnasio y para casa, todos con su técnica en animación 3D.
 - Los 420 ejercicios son los de la app. Esta web publica por ahora 212 fichas de ejercicio; el resto se irá añadiendo.
 - Funciona sin conexión: los entrenos se guardan en el iPhone, con copias de seguridad.
+- Pesos en kilos o en libras: se elige en Ajustes.
 - No pide cuenta ni correo y no lleva anuncios.
-- Precio: descarga gratuita, sin plan gratuito. Para usarla hace falta Gymteca Pro: 4,99 al mes o 49,99 al año (con dos semanas de prueba gratuita para quien no la haya usado antes) o 79,99 en un pago único «de por vida», sin prueba. Son precios de referencia; el definitivo, en tu moneda, es el que muestra el App Store al comprar.
-- Disponibilidad: en el App Store, como «Gymteca para iPhone»: https://apps.apple.com/app/idAPP_STORE_ID_PENDIENTE. De momento, solo iPhone.
+- Precio: descarga gratuita, sin plan gratuito. Para usarla hace falta Gymteca Pro: 4,99 al mes o 49,99 al año (con dos semanas de prueba gratuita para quien no la haya usado antes) o 79,99 en un pago único «de por vida», sin prueba. Son precios en dólares o en euros; en otros países cambian (en México: 99, 999 y 1.799 pesos), y el definitivo, en tu moneda, es el que muestra el App Store al comprar.
+- Disponibilidad: en el App Store, como «Gymteca: Rutinas de gimnasio»: https://apps.apple.com/app/id6848698380. De momento, solo iPhone, con iOS 15 o posterior.
 - Quién la hace: una sola persona, de principio a fin.
 - No sustituye a un médico ni a un entrenador titulado.
 - Contacto: hola@gymteca.com
