@@ -81,7 +81,10 @@ body:has(>main>.portada) .nav,body:has(>.prod) .nav,body:has(>.ficha) .nav,body:
 .portada .cartel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);column-gap:40px;align-items:start}
 .portada h1{grid-column:1/-1;font-size:clamp(42px,6.7vw,102px);line-height:.94;letter-spacing:-.043em;margin:12px 0 34px}
 .portada .who{grid-column:1/-1}
-.portada .fig{grid-column:2;grid-row:3/span 4;align-self:end;width:122%;max-width:none;height:auto;margin:-5vw 0 0 -8%}
+.portada .moviles{grid-column:2;grid-row:3/span 4;align-self:start;display:flex;justify-content:center;gap:clamp(16px,2vw,26px);margin:-10px 0 -300px}
+.portada .moviles .phone{width:min(270px,46%);flex:none;margin:0}
+.portada .moviles .a{transform:rotate(-4deg)}
+.portada .moviles .b{transform:rotate(4deg);margin-top:64px}
 .portada .cartel>:is(.lead,.store-hero,.cta,.soon){grid-column:1}
 
 /* Marcador de series: por dónde va la app y ejemplo de registro */
@@ -141,7 +144,10 @@ body:has(>main>.portada) .nav,body:has(>.prod) .nav,body:has(>.ficha) .nav,body:
   .hero .wrap,.portada .cartel{grid-template-columns:minmax(0,1fr);gap:0}
   .hero .phone,.hero .log{margin-top:36px}
   .portada h1{font-size:clamp(42px,12.4vw,92px);margin-bottom:0}
-  .portada .fig{grid-column:1;grid-row:auto;width:106%;margin:0 -3% 10px}
+  .portada .moviles{grid-column:1;grid-row:auto;gap:12px;margin:16px 0 34px}
+  .portada .moviles .phone{width:min(270px,45%);border-radius:clamp(26px,7.4vw,44px);padding:clamp(6px,1.6vw,10px)}
+  .portada .moviles .phone img{border-radius:clamp(20px,5.8vw,34px)}
+  .portada .moviles .b{margin-top:26px}
   .split{grid-template-columns:1fr}
   .split .card,.split .card:hover{padding:32px 24px 60px}
   .split .yes{clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),0 100%);margin:0 0 -14px}
