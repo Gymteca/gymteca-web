@@ -273,6 +273,7 @@ Generadas con el algoritmo de la app para perfiles de ejemplo (ganar músculo, s
 ## Guías
 
 - [Guías de entrenamiento](https://gymteca.com/guias/): índice de las guías de Gymteca.
+- [Gimnasio para principiantes: cómo empezar](https://gymteca.com/guias/gimnasio-para-principiantes): qué hacer el primer día minuto a minuto, cuántos días ir, tabla de máquinas básicas, cómo elegir el peso la primera vez, qué significa «3 × 12», plan de ejemplo del primer mes y normas de sala.
 - [Cómo apuntar tus entrenamientos en el gimnasio](https://gymteca.com/guias/como-apuntar-tu-entrenamiento): qué anotar en cada serie (ejercicio, peso, repeticiones), cuándo hacerlo, libreta, hoja de cálculo o app, un ejemplo de cuatro semanas y errores frecuentes.
 - [Progresión de cargas: cuándo subir el peso](https://gymteca.com/guias/progresion-de-cargas): la doble progresión del Coach de Gymteca con ejemplos en kg y lb, saltos de peso por tipo de equipo, tope del 10 % por subida, qué hacer si te quedas corto y cuándo propone una semana de descarga.
 - [Semana de descarga: qué es y cada cuánto hacerla](https://gymteca.com/guias/semana-de-descarga): qué es una semana de descarga, cada cuánto la propone el Coach de Gymteca según la experiencia y el registro, cómo hacerla con menos series o menos peso (ejemplos en kilos) y qué señales del registro la piden, con fuentes.
