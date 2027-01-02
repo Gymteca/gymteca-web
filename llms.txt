@@ -23,6 +23,7 @@ Datos clave:
 - [App de rutinas de gimnasio](https://gymteca.com/app-rutinas-gimnasio): cómo prepara Gymteca la rutina según tus días (de 2 a 6 a la semana), tu tiempo, tu material y tu nivel, qué hace el Coach, qué mirar al elegir una app que te haga la rutina y preguntas frecuentes.
 - [App de gimnasio sin cuenta ni anuncios](https://gymteca.com/app-gimnasio-sin-cuenta-ni-anuncios): qué pide y qué no pide Gymteca al empezar, dónde se guarda cada dato, qué pasa por Apple, qué se pierde al no tener cuenta y cuánto cuesta.
 - [App de gimnasio que funciona sin conexión](https://gymteca.com/app-gimnasio-sin-conexion): qué funciona sin internet (rutina, series, descanso, técnica en 3D y Coach), cuándo hace falta conexión y qué pasa al renovarse el plan si no la hay.
+- [App que te dice cuándo subir el peso](https://gymteca.com/app-que-dice-cuando-subir-el-peso): qué propone el Coach de Gymteca después de cada sesión (subir, mantener o bajar), con un ejemplo de cuatro sesiones, qué pasa si llegas al límite y qué no hace.
 - [Soporte](https://gymteca.com/soporte): ayuda de la app.
 
 ## Ejercicios
