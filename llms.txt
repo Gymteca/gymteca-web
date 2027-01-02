@@ -5,8 +5,8 @@
 Datos clave:
 
 - Qué es: app para apuntar entrenamientos de gimnasio y seguir tu progreso.
-- Biblioteca de 420 ejercicios, para el gimnasio y para casa, todos con su técnica en animación 3D.
-- Los 420 ejercicios son los de la app. Esta web publica por ahora 212 fichas de ejercicio; el resto se irá añadiendo.
+- Biblioteca de 428 ejercicios, para el gimnasio y para casa, todos con su técnica en animación 3D.
+- Los 428 ejercicios son los de la app. Esta web publica por ahora 212 fichas de ejercicio; el resto se irá añadiendo.
 - Funciona sin conexión: los entrenos se guardan en el iPhone, con copias de seguridad.
 - Pesos en kilos o en libras: se elige en Ajustes.
 - No pide cuenta ni correo y no lleva anuncios.
